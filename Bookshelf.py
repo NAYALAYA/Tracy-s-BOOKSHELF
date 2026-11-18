@@ -87,5 +87,6 @@ for index, (name, author) in enumerate(books.items()):
     sety(200 - (index * 70))
     write(f"{name} by {author}", font = ("Courtier", 15, "bold"))
 
+hideturtle()
 #keeps the window open
 done()
