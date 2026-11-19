@@ -13,13 +13,6 @@ print(pos())
 
 bgcolor("#A1867F")
 
-
-# square
-for i in range(4):
-    forward(50) # pixels
-    left(90)
-
-
 # title
 color("#F2EDEB")
 penup()
@@ -76,16 +69,122 @@ books = {
     "Solo" : "Kwame Alexander"
 }
 
-# show the books on the shelf
+# drawing the books on the shelf
+
+color("#700C0C")
+
+start_x = -170
+start_y = 230
+
+x = -170
+
+y = 230
+
+bouk = 0
+
+pensize(1)
+penup()
+goto(x, y)
+
+begin_fill()
+for i in range(2):
+    pendown()
+    forward(112)
+    right(90)
+    forward(140)
+    right(90)
+    penup()
+end_fill()
+
+''''''
+
+color("#C40A7D")
+x += 130
+goto(x, y)
+
+begin_fill()
+for i in range(2):
+    pendown()
+    forward(112)
+    right(90)
+    forward(140)
+    right(90)
+    penup()
+end_fill()
+
+''''''
+
+color("#AF770E")
+
+x += 150
+goto(x, y)
+
+begin_fill()
+for i in range(2):
+    pendown()
+    forward(120)
+    right(90)
+    forward(140)
+    right(90)
+    penup()
+end_fill()
+
+''''''
+
+color("#1AC41A")
+
+x = -170
+y = 70
+goto(x, y)
+
+begin_fill()
+for i in range(2):
+    pendown()
+    forward(112)
+    right(90)
+    forward(140)
+    right(90)
+    penup()
+end_fill()
+
+''''''
+
+color("#C45D0A")
+x += 130
+goto(x, y)
+
+begin_fill()
+for i in range(2):
+    pendown()
+    forward(112)
+    right(90)
+    forward(140)
+    right(90)
+    penup()
+end_fill()
+
+
+# show the book titles on the books
 
 color("#F2EDEB")
-penup()
-goto(-165, 200)
+
+x = -165
+y = 170
+
+iteM = 0
 
 for index, (name, author) in enumerate(books.items()):
     penup()
-    setx(-165 - (index * -140))
-    write(f"{name} \n by {author}", font = ("Courtier", 8, "bold"))
+    goto(x, y)
+    write(f"{name}\n{author}", font = ("Courtier", 8, "bold"))
+    iteM += 1
+
+    if iteM % 3 == 0:
+      x = -150 
+      y -= 170
+    else:
+       x += 140
+
 
 hideturtle()
 #keeps the window open
