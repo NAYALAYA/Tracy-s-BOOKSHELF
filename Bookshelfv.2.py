@@ -84,6 +84,7 @@ itume = 0
 pensize(1)
 penup()
 
+color("#8F6359")
 for i in range(8):
    # draw one rectangle
     begin_fill()
@@ -104,158 +105,41 @@ for i in range(8):
     else:
        x += 10
 
+# books outlines
+x = -180
 
+y = 230
 
+rect_width = 140
 
-''''''
-# color("#700C0C")
+rect_hight = 140
 
-# start_x = -170
-# start_y = 230
+itume = 0
 
-# x = -170
+pensize(5)
 
-# y = 230
-
-# bouk = 0
-
-# pensize(1)
-# penup()
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(112)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-
-# ''''''
-
-# color("#BB0000")
-# x += 130
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(112)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-
-# ''''''
-
-# color("#C45F00")
-
-# x += 150
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(120)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-
-# ''''''
-
-# color("#C7A900")
-
-# x = -170
-# y = 70
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(112)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-
-# ''''''
-
-# color("#829100")
-# x += 130
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(110)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-
-# ''''''
-
-# color("#169B05")
-
-# x += 140
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(109)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-
-# ''''''
-
-# color("#026583")
-
-# x = -170
-# y = -90
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(122)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-
-# ''''''
-
-# color("#3D008D")
-
-# x += 140
-# goto(x, y)
-
-# begin_fill()
-# for i in range(2):
-#     pendown()
-#     forward(106)
-#     right(90)
-#     forward(140)
-#     right(90)
-#     penup()
-# end_fill()
-''''''
+color("#240E02")
+for i in range(8):
+   # draw one rectangle outline
+    goto(x, y)
+    for i in range(2):
+        pendown()
+        forward(rect_width)
+        right(90)
+        forward(rect_hight)
+        right(90)
+        penup()
+    x += 140
+    itume += 1
+    if itume % 3 == 0:
+      x = -180
+      y -= 170
+    else:
+       x += 10
 
 # show the book titles on the books
 
-color("#F2EDEB")
+color("#000000")
 
 x = -167
 y = 158
