@@ -71,11 +71,11 @@ books = {
 
 # drawing the books on the shelf
 
-x = -168
+x = -180
 
 y = 230
 
-rect_width = 115
+rect_width = 140
 
 rect_hight = 140
 
@@ -97,6 +97,12 @@ for i in range(8):
         penup()
     end_fill()
     x += 140
+    itume += 1
+    if itume % 3 == 0:
+      x = -180
+      y -= 170
+    else:
+       x += 10
 
 
 
@@ -259,14 +265,14 @@ iteM = 0
 for index, (name, author) in enumerate(books.items()):
     penup()
     goto(x, y)
-    write(f" {name}\n  {author}", font = ("Courtier", 8, "bold"))
+    write(f"  {name}\n  {author}", font = ("Courtier", 8, "bold"))
     iteM += 1
 
     if iteM % 3 == 0:
-      x = -167 
+      x = -170 
       y -= 170
     else:
-       x += 140
+       x += 142
 
 
 hideturtle()
