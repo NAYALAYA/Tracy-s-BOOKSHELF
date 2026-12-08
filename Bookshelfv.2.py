@@ -265,7 +265,7 @@ iteM = 0
 for index, (name, author) in enumerate(books.items()):
     penup()
     goto(x, y)
-    write(f"  {name}\n  {author}", font = ("Courtier", 8, "bold"))
+    write(f"   {name}\n   {author}", font = ("Courtier", 8, "bold"))
     iteM += 1
 
     if iteM % 3 == 0:
